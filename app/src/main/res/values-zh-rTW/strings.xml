@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Digifinex</string>
+
+    <!-- Home -->
+    <string name="home_button_question_1">題目一</string>
+    <string name="home_button_question_2">題目二</string>
+
+    <!-- Order Book -->
+    <string name="order_book_header_price">價格(USDT)</string>
+    <string name="order_book_header_amount">數量(BTC)</string>
+    <string name="order_book_header_total">總計(BTC)</string>
+    <string name="order_book_buy_label">B</string>
+    <string name="order_book_sell_label">S</string>
+    <string name="order_book_converted_price">≈$%1$s</string>
+    <string name="order_book_error_connection">連線失敗，請稍後再試</string>
+</resources>
